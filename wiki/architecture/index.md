@@ -160,8 +160,8 @@ Nodes of the same major version may run together, so these must not change withi
   the lease key; with `routeBySlot` every script call stays within one hash slot and only durations cross nodes.
 - **Zookeeper:** ephemeral `/simba/leases/{name}` (token = `czxid`), `/simba/groups/{g}/{sid}`.
 
-The full list, kept with the code, is in
-[AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md#wire-contracts).
+The full list, kept with the code, is in the `AGENTS.md` of the relevant module, linked from the root
+[AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md).
 
 ## Design Records
 

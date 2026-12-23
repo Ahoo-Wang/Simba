@@ -6,7 +6,7 @@
 
 ## Checklist
 
-- [ ] Tests cover the change (TCK `MutexContendServiceSpec` for backend semantics; deterministic, no sleeps)
+- [ ] Tests cover the change (TCK `LeaseBackendSpec` for backend semantics; deterministic, no sleeps)
 - [ ] `./gradlew check` passes locally (needs Docker for the JDBC/Redis Testcontainers)
 - [ ] Docs updated in English and Chinese (`README*`, `wiki/`, `wiki/llms-full.txt` via `pnpm run sync:llms`)
 - [ ] `AGENTS.md` updated if an invariant changed; ADR added for design decisions (`docs/adr/`)
