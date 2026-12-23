@@ -7,8 +7,8 @@ description: Build Simba, run its tests, change the engine safely, add a backend
 
 The workflow, commit conventions, quality gates and release process are defined in
 [CONTRIBUTING.md](https://github.com/Ahoo-Wang/Simba/blob/main/CONTRIBUTING.md). This page covers the technical side.
-Read [Architecture](/architecture/) first; the invariants an agent or reviewer checks are listed in
-[AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md).
+Read [Architecture](/architecture/) first; the invariants an agent or reviewer checks are listed in the `AGENTS.md`
+of the relevant module, linked from the root [AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md).
 
 ## Build and Test
 
@@ -65,7 +65,7 @@ the JDBC SQL or schema, or the public `simba-core` API needs agreement before co
 | `README.md` / `README.zh-CN.md` | Landing page: what Simba is, install, one example per API |
 | `wiki/` (this site) | Guides, reference and architecture; English at the root, Chinese under `zh/` |
 | `docs/adr/` | Design decisions and their rationale |
-| `AGENTS.md` | Invariants and traps for maintainers and coding agents |
+| `AGENTS.md` (root and per module) | Invariants and traps for maintainers and coding agents |
 
 Every page change is made in both languages; the page ownership and writing rules are in
 [`wiki/AGENTS.md`](https://github.com/Ahoo-Wang/Simba/blob/main/wiki/AGENTS.md). Mermaid diagrams render in the

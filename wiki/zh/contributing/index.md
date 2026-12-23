@@ -7,8 +7,8 @@ description: 构建 Simba、运行测试、安全地修改引擎、借助 TCK �
 
 工作流程、提交约定、质量门禁和发布流程定义在
 [CONTRIBUTING.md](https://github.com/Ahoo-Wang/Simba/blob/main/CONTRIBUTING.md) 中。本页介绍技术方面的内容。
-请先阅读 [架构](/zh/architecture/)；agent 或评审者检查的不变量列在
-[AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md) 中。
+请先阅读 [架构](/zh/architecture/)；agent 或评审者检查的不变量列在相应模块的 `AGENTS.md` 中，入口见根目录的
+[AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md)。
 
 ## 构建与测试 {#build-and-test}
 
@@ -62,7 +62,7 @@ description: 构建 Simba、运行测试、安全地修改引擎、借助 TCK �
 | `README.md` / `README.zh-CN.md` | 入口页：Simba 是什么、安装、每个 API 一个示例 |
 | `wiki/`（本站） | 指南、参考和架构；英文位于根目录，中文位于 `zh/` 下 |
 | `docs/adr/` | 设计决策及其理由 |
-| `AGENTS.md` | 面向维护者和编码 agent 的不变量与陷阱 |
+| `AGENTS.md`（根目录及各模块） | 面向维护者和编码 agent 的不变量与陷阱 |
 
 每次页面修改都要同时更新两种语言；页面归属和写作规则见
 [`wiki/AGENTS.md`](https://github.com/Ahoo-Wang/Simba/blob/main/wiki/AGENTS.md)。Mermaid 图在浏览器中渲染，因此构建通过并不能说明其语法正确：

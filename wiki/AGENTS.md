@@ -14,6 +14,7 @@ pnpm run preview      # Preview the build
 pnpm run fix:mermaid  # Fix common Mermaid syntax issues; run after editing diagrams
 pnpm run check:mermaid # Parse every Mermaid diagram in headless Chrome ($CHROME_BIN, else Chrome on PATH or macOS)
 pnpm run sync:llms    # Regenerate llms-full.txt from the English pages
+pnpm run check:llms   # Verify llms-full.txt matches the English pages
 ```
 
 The `Deploy Wiki to GitHub Pages` workflow builds the site and runs `check:mermaid` and `check:llms` on every pull

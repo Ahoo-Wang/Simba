@@ -148,8 +148,8 @@ stateDiagram-v2
   hash slot 内，节点之间只传递时长。
 - **Zookeeper：** 临时节点 `/simba/leases/{name}`（token = `czxid`）、`/simba/groups/{g}/{sid}`。
 
-完整列表与代码放在一起，见
-[AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md#wire-contracts)。
+完整列表与代码放在一起，位于相应模块的 `AGENTS.md`，入口见根目录的
+[AGENTS.md](https://github.com/Ahoo-Wang/Simba/blob/main/AGENTS.md)。
 
 ## 设计记录 {#design-records}
 
