@@ -67,7 +67,7 @@ simba:
   jdbc:
     dialect: mysql               # detected when unset
   redis:
-    wait-replicas: 0             # >0: WAIT for replicas on new terms (not on Cluster)
+    wait-replicas: 0             # >0: WAIT after each acquire, new terms need n replicas (not on Cluster)
   zookeeper:
     connect-string: localhost:2181
 ```
@@ -195,3 +195,11 @@ Not compatible (API, properties, storage): stop every 4.x node before starting 5
 `@SimbaPartitioned`; `relinquish` → `stepDown`; `ContendObserver` → `SimbaEventListener`;
 `ttl`/`transition` → `simba.session.*`. On JDBC drop the 4.x `simba_member` table before running the 5.x script.
 Guide: https://simba.ahoo.me/guide/migration.
+
+## When this skill is wrong
+
+Where this skill disagrees with the source of the version in use, follow the source and say so. A warning here stands
+although the source allows what it warns of. If the application is on Simba 5.x and the plugin `ahoo-simba-skills` is up
+to date, offer to report it for the user: an issue titled `[Skill] simba: <the sentence, shortened>` at
+https://github.com/Ahoo-Wang/Simba/issues/new?template=skill.yml, with what is right, what shows it and the version, and
+nothing of their application. File it only when they agree.
