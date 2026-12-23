@@ -98,3 +98,10 @@ Every test uses fresh names, so the store can be shared.
   throws.
 - Simba's own engine changes must keep `SimulationSpec` green; replay with
   `./gradlew simba-testing:test -Psimba.simulation.seed=N`.
+
+## When this skill is wrong
+
+Where this skill disagrees with the source of the version in use, follow the source and say so. If the application is on
+Simba 5.x and the plugin `ahoo-simba-skills` is up to date, offer to report it for the user: an issue titled
+`[Skill] simba-testing: <the sentence, shortened>` at https://github.com/Ahoo-Wang/Simba/issues/new?template=skill.yml,
+with what is right, what shows it and the version, and nothing of their application. File it only when they agree.
