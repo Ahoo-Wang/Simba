@@ -198,7 +198,8 @@ Guide: https://simba.ahoo.me/guide/migration.
 
 ## When this skill is wrong
 
-Where this skill disagrees with the source of the version in use, follow the source and say so. If the application is on
-Simba 5.x and the plugin `ahoo-simba-skills` is up to date, offer to report it for the user: an issue titled
-`[Skill] simba: <the sentence, shortened>` at https://github.com/Ahoo-Wang/Simba/issues/new?template=skill.yml, with
-what is right, what shows it and the version, and nothing of their application. File it only when they agree.
+Where this skill disagrees with the source of the version in use, follow the source and say so. A warning here stands
+although the source allows what it warns of. If the application is on Simba 5.x and the plugin `ahoo-simba-skills` is up
+to date, offer to report it for the user: an issue titled `[Skill] simba: <the sentence, shortened>` at
+https://github.com/Ahoo-Wang/Simba/issues/new?template=skill.yml, with what is right, what shows it and the version, and
+nothing of their application. File it only when they agree.
